@@ -1,0 +1,63 @@
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f4f6f9;
+}
+
+/* Center containers */
+.container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+}
+
+/* Card style */
+.card{
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  width:350px;
+  box-shadow:0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input, textarea{
+  width:100%;
+  padding:10px;
+  margin-top:5px;
+  border:1px solid #ccc;
+  border-radius:5px;
+  font-size:14px;
+}
+
+/* Buttons */
+button{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:5px;
+  cursor:pointer;
+  font-size:14px;
+}
+
+button:hover{
+  background:#1d4ed8;
+}
+
+/* Dashboard layout */
+.dashboard{
+  max-width:900px;
+  margin:auto;
+  padding:20px;
+}
+
+/* Complaint card */
+.complaint-card{
+  background:white;
+  padding:15px;
+  border-radius:8px;
+  margin-bottom:15px;
+  box-shadow:0px 3px 10px rgba(0,0,0,0.1);
+}

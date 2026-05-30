@@ -1,0 +1,15 @@
+venv/
+node_modules/
+__pycache__/
+
+backend/venv/
+backend/uploads/
+backend/instance/
+
+*.db
+*.h5
+*.keras
+*.pkl
+*.pth
+
+.env
